@@ -28,7 +28,7 @@
 ### GET /api/apartments/{apartment_id}/ 
 Получение информации о помещении по ID
 
-### GET /api/apartments/{apartment_id}/accrual/?year=YYYY&month=M
+### GET /api/apartments/{apartment_id}/accrual/?year=YYYY&month=M/
 Получение платы за указанное помещение (по ID) за указанный месяц. Расчет проводится "динамически": если в указанном месяце менялся тариф/площадь помещения, это будет учтено в финальном результате.
 
 ## Технологии
